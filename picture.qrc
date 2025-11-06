@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icon/left.svg</file>
+        <file>icon/music.svg</file>
+        <file>icon/right.svg</file>
+        <file>icon/播放.svg</file>
+        <file>icon/静音.svg</file>
+        <file>icon/声音.svg</file>
+        <file>icon/文件夹.svg</file>
+        <file>icon/暂停.svg</file>
+    </qresource>
+</RCC>
